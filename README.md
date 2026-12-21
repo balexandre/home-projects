@@ -6,10 +6,13 @@ Things I design and build for the home, one folder each: furniture, organisers a
 |---|---|---|---|
 | [valet-stand](valet-stand/) | Bedroom stand for laying out the next day's clothes: shoulders for a shirt or jacket, two trouser bars, a tray and an open wire globe for small things | Oak or ash board, dowels, black PETG prints | Designed, bracket test print next |
 | [pena-palace](pena-palace/) | Palácio da Pena in Sintra at 1:400, a multicolour print of the palace on its hill | Eight colours of PLA | Designed, not printed yet |
+| [bubbles](bubbles/) | Shower hose nozzle with five jets that whip bubble bath into foam | One PETG print | Designed, not printed yet |
 
 ![valet stand](valet-stand/docs/preview.png)
 
 ![Palácio da Pena](pena-palace/docs/preview.png)
+
+![bubbles](bubbles/docs/preview.png)
 
 ## Layout
 
