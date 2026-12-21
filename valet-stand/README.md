@@ -77,7 +77,7 @@ Measure the dowels first. If they aren't 28.0 and 15.0 mm, change `leg_d` and `b
 | [joint-test.stl](stl/joint-test.stl), **print before the shoulders** | 72 x 30 x 45 mm | 5 / 30 % | No |
 | [shoulder-right.stl](stl/shoulder-right.stl), 1 of each with [shoulder-left.stl](stl/shoulder-left.stl) | 219 x 90 x 45 mm | 5 / 30 % | Under the rounded lower edge |
 | [bar-end.stl](stl/bar-end.stl), **print 2** | 66 x 24 x 14 mm | 4 / 30 % | No |
-| [tray-ramp-right.stl](stl/tray-ramp-right.stl) or [tray-ramp-front.stl](stl/tray-ramp-front.stl) | 240 x 120 x 30 mm | 3 / 20 % | No |
+| [tray-ramp-side.stl](stl/tray-ramp-side.stl) or [tray-ramp-front.stl](stl/tray-ramp-front.stl) | 240 x 120 x 30 mm | 3 / 20 % | No |
 | [tray-collar.stl](stl/tray-collar.stl) | 100 x 100 x 40 mm | 5 / 40 % | No |
 | [globe-top.stl](stl/globe-top.stl) | 140 x 140 x 49 mm | 4 / 100 % | Try without |
 | [globe-bottom.stl](stl/globe-bottom.stl) | 140 x 140 x 84 mm | 4 / 100 % | Tree supports inside |
@@ -102,13 +102,13 @@ The globe is optional. Without it, leave out both globe parts and cut the post t
 
 ## Tray
 
-| Ramp on the right | Ramp in front |
+| Ramp on the side (left or right) | Ramp in front |
 |---|---|
-| ![tray with the ramp on the right end](docs/preview-tray-right.png) | ![tray with the ramp along the front](docs/preview-tray-front.png) |
+| ![tray with the ramp on one side](docs/preview-tray-side.png) | ![tray with the ramp along the front](docs/preview-tray-front.png) |
 
 One side has no wall. The floor curves up to it over the last 40 mm, so you can hold one hand under the edge and drag rings or coins into it with the other. Things don't roll out by themselves, because they have to go up the ramp first. The floor also curves up into the other three walls with a 10 mm radius, so small things don't get stuck in corners. Leave the floor bare: felt grips coins and rings.
 
-Both trays fit the same collar and can be swapped. They also fit turned around, so the ramp on the right can go on the left.
+Both trays fit the same collar and can be swapped. The side ramp works on the left or the right: it is the same print, turned around.
 
 ### Magnets
 
