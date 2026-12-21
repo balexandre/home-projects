@@ -1,0 +1,4 @@
+*.stl binary
+*.sc binary
+*.3mf binary
+*.step text eol=lf

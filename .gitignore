@@ -1,0 +1,16 @@
+# Slicer / CAD temp files
+*.gcode
+*.bgcode
+*.3mf.bak
+*.bak
+.~*.lock
+*~
+
+# Secrets
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
