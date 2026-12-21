@@ -39,7 +39,7 @@ The front leg carries only the shoulders, so a buttoned shirt, a sweater or a dr
 |---|---|
 | [cad/valet-stand.sc](cad/valet-stand.sc) | The parametric source for SolidCraft |
 | [cad/valet-stand.step](cad/valet-stand.step) | The whole stand, wood included, for Fusion, FreeCAD and other CAD tools |
-| [stl/](stl/) | The nine printed parts, one of each |
+| [stl/](stl/) | The print files: print two of `bar-end.stl` and one of each of the others |
 
 ## Wood
 
@@ -75,11 +75,13 @@ Measure the dowels first. If they aren't 28.0 and 15.0 mm, change `leg_d` and `b
 |---|---|---|---|
 | [bar-bracket.stl](stl/bar-bracket.stl), **print this first** | 44 x 60 x 36 mm | 5 / 40 % | No |
 | [shoulder-right.stl](stl/shoulder-right.stl), [shoulder-left.stl](stl/shoulder-left.stl) | 205 x 90 x 45 mm | 5 / 30 % | Under the rounded lower edge |
-| [bar-end-right.stl](stl/bar-end-right.stl), [bar-end-left.stl](stl/bar-end-left.stl) | 66 x 24 x 14 mm | 4 / 30 % | No |
+| [bar-end.stl](stl/bar-end.stl), **print 2** | 66 x 24 x 14 mm | 4 / 30 % | No |
 | [tray.stl](stl/tray.stl) | 240 x 120 x 30 mm | 3 / 20 % | No |
 | [tray-collar.stl](stl/tray-collar.stl) | 70 x 70 x 40 mm | 5 / 40 % | No |
 | [globe-top.stl](stl/globe-top.stl) | 140 x 140 x 49 mm | 4 / 100 % | Try without |
 | [globe-bottom.stl](stl/globe-bottom.stl) | 140 x 140 x 84 mm | 4 / 100 % | Tree supports inside |
+
+The bar ends are the same part, turned around. So are the shoulders: two of either file also fit. Printing one right and one left puts the bed side at the back on both, so the finish matches from the front.
 
 The tray fits the 256 mm single-nozzle bed but not the 235.5 mm dual-nozzle width.
 
