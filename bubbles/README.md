@@ -4,9 +4,9 @@ A shower hose nozzle that whips bubble bath into foam. Five thin jets fan out fr
 
 ![the knob with its five jet holes](docs/preview.png)
 
-| Side | Cut in half |
+| Side | Cut open, with the water in blue |
 |---|---|
-| ![side view](docs/side.png) | ![the bore splitting into tapered channels](docs/section.png) |
+| ![side view](docs/side.png) | ![the bore feeding five jets](docs/cutaway-water.png) |
 
 ## Status
 
@@ -57,6 +57,16 @@ The knob flares out at 45° above the thread and the bore ends in a 45° cone, s
 
 Check the water temperature, and keep an eye on children while they use it.
 
-## How it works
+## How the jets work
 
-The bore splits into five channels that narrow smoothly to 1.4 mm, so little pressure is lost before the water leaves. The jets can't go above the pressure in the hose. Smaller holes give faster jets but clog sooner with limescale.
+![cut open through two of the jets](docs/cutaway.png)
+
+The wedge between two jets is cut away here, so both channels show along their full length. From the hose up:
+
+1. **Bore:** 12 mm wide, so the water moves slowly and loses little pressure. It ends in a 45° cone, which prints without supports.
+2. **Funnel:** each of the five channels starts 5.8 mm wide and narrows over 15 mm. The smooth taper speeds the water up with less loss than a straight hole.
+3. **Outlet:** the last 2 mm is straight, 1.4 mm wide, to keep the jet tight.
+
+The channels tilt 20° outwards, so the jets spread over the water instead of hitting one spot.
+
+The five holes together are 7.7 mm², against 113 mm² for the bore, so nearly all the pressure is used at the outlets. The jets can't go above the pressure in the hose. Smaller holes (`jet_d`) give faster jets but clog sooner with limescale.
